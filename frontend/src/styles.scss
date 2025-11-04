@@ -1,4 +1,3 @@
-
 // Include theming for Angular Material with `mat.theme()`.
 // This Sass mixin will define CSS variables that are used for styling Angular Material
 // components according to the Material 3 design spec.
@@ -14,11 +13,11 @@ html {
       tertiary: mat.$orange-palette,
     ),
     typography: (
-      plain-family:"Bitcount Grid Single",
-      brand-family:"Bitcount Grid Single",
-      bold-weight: 600,
-      medium-weight: 500,
-      regular-weight: 400
+        plain-family: "Bitcount Grid Single",
+        brand-family: "Bitcount Grid Single",
+        bold-weight: 600,
+        medium-weight: 500,
+        regular-weight:400
     ),
     density: 0,
   ));
@@ -40,42 +39,59 @@ body {
   // Reset the user agent margin.
   margin: 0;
 
-  @include mat.dialog-override(
-    (container-shape: 6px)
-  );
+  @include mat.dialog-overrides(
+    (container-shape:6px),
+  )
 }
-
 /* You can add global styles to this file, and also import other style files */
+
+
 html, body { height: 100%; }
+body {
+    margin: 0;
+    font-family:
+    "Bitcount Grid Single" ,
+    'Segoe UI'
+}
 
 .elevated{
-  box-shadow: var(--mat-sys-level2);
+    box-shadow: var(--mat-sys-level2);
 }
+
 button[matButton]{
-  @include mat.button-override(
-    (filled-container-shape: 6px,
-    outlined-container-shape: 6px,
-    text-container-shape: 6px,
-    protected-container-shape:6px,
-    tonal-container-shape:6px,
-    filled-horizontal-padding: 12px,
-    outlined-horizontal-padding:12px,
-    filled-icon-spacing: 12px)
-  )
+    @include mat.button-overrides(
+        (
+        filled-container-shape: 6px,
+        outlined-container-shape: 6px,
+        text-container-shape:6px,
+        protected-container-shape:6px,
+        tonal-container-shape:6px,
+        filled-horizontal-padding:12px,
+        outlined-horizontal-padding:12px,
+        filled-icon-spacing:12px
+
+        )
+    )
 }
 
 button[matIconButton]{
-  @include mat.icon-button-override(
-    (container-shape:6px)
-  )
+    @include mat.icon-button-overrides(
+        (
+            container-shape:6px
+        )
+    )
 }
+
 button[matButton='outlined'].danger{
-  @include mat.button-override(
-    (outlined-label-text-color:var(--mat-sys-error),
-    outlined-outline-color:var(--mat-sys-error),
-    outlined-state-layer-color: var(--mat-sys-error),
-    ))
+    @include mat.button-overrides(
+        (
+            outlined-label-text-color: var(--mat-sys-error),
+            outlined-outline-color: var(--mat-sys-error),
+            outlined-state-layer-color: var (--mat-sys-error)
+
+        )
+    )
 }
 .danger{
-  color: var(--mat-sys-error);
+    color: var(--mat-sys-error);
 }
