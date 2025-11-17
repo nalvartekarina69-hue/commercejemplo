@@ -5,7 +5,7 @@ export class UserPassword{
         this.validar()
     }
     private validar(){
-        if(this.value.length<16){
+        if(this.value.length>16){
             throw new Error("La contraseña no cumple el critero de seguridad")
         }
     }

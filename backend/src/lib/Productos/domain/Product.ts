@@ -1,8 +1,8 @@
-import { ProductCantidad } from "./ProductCantidad"
-import { ProductCategory } from "./ProductCategory"
-import { ProductDescription } from "./ProductDescription"
-import { ProductId } from "./ProductId"
-import { ProductName } from "./ProductName"
+import { ProductCantidad } from './ProductCantidad';
+import { ProductCategory } from './ProductCategory';
+import { ProductDescription } from './ProductDescription';
+import { ProductId } from './ProductId';
+import { ProductName } from './ProductName';
 
 export class Product{
     id: ProductId

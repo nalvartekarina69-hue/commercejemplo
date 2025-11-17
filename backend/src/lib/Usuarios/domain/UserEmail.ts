@@ -5,8 +5,8 @@ export class UserEmail{
         this.validar()
     }
     private validar(){
-        if(this.value.includes("@") || this.value.includes(".")){
-            throw new Error("Este no es un correo válido")
+        if(!this.value.includes("@") || !this.value.includes(".")){
+            throw new Error('El correo debe contener "@" y "." para ser válido')
         }
     }
 }
